@@ -1,0 +1,6 @@
+{
+  "name": "The Gospel of John: Interactive Journey",
+  "description": "Walk through Cana, Jacob's Well, Bethany, and Galilee in interactive 3D, read all 21 chapters of John and key Old & New Testament NKJV passages, and test your knowledge in the Bible Quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
